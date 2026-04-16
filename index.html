@@ -26,13 +26,20 @@
   <body data-ab-variant="b">
     <header class="header">
       <div class="header-top">
-        <img
-          src="./assets/logo-delivery-b.svg"
-          width="44"
-          height="44"
-          alt="RushEats"
-          class="header-logo"
-        />
+        <button
+          type="button"
+          class="logo-btn"
+          id="btn-inicio"
+          aria-label="Volver al inicio"
+        >
+          <img
+            src="./assets/logo-delivery-b.svg"
+            width="44"
+            height="44"
+            alt="RushEats"
+            class="header-logo"
+          />
+        </button>
         <h1>RushEats</h1>
       </div>
       <!-- Flujo confuso: “Restaurantes” y “Categorías” parecen lo mismo pero son pasos distintos -->
@@ -101,7 +108,9 @@
           <!-- Botón resumen poco visible -->
           <button type="button" id="btn-carrito" class="btn btn-faint">
             <span>Ver resumen</span>
-            <span id="carrito-count" class="btn-badge" aria-live="polite">0</span>
+            <span id="carrito-count" class="btn-badge" aria-live="polite"
+              >0</span
+            >
           </button>
         </div>
       </section>
@@ -171,7 +180,13 @@
       </section>
     </main>
 
-    <div class="modal" id="modal-cambio-rest" role="dialog" aria-modal="true" hidden>
+    <div
+      class="modal"
+      id="modal-cambio-rest"
+      role="dialog"
+      aria-modal="true"
+      hidden
+    >
       <div class="modal-backdrop" data-close="true"></div>
       <div class="modal-card" role="document">
         <h3>¿Cambiar de local?</h3>
